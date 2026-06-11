@@ -1,0 +1,261 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===== RESET DASAR ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== NAVIGASI — flexbox horizontal ===== */
+nav {
+    background-color: #1a252f;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+nav a {
+    color: #aab7c4;
+    text-decoration: none;
+    padding: 16px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    display: inline-block;
+    border-bottom: 3px solid transparent;
+    transition: color 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+    letter-spacing: 0.02em;
+}
+
+/* CSS hover effect pada navigasi */
+nav a:hover {
+    color: #ffffff;
+    border-bottom-color: #3498db;
+    background-color: rgba(52, 152, 219, 0.1);
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(135deg, #1a252f 0%, #2980b9 100%);
+    color: white;
+    padding: 55px 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+/* ===== MAIN CONTENT ===== */
+main {
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 24px;
+    flex: 1;
+}
+
+/* ===== PARAGRAF ===== */
+main p {
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 14px;
+    line-height: 1.85;
+    text-align: justify;
+}
+
+/* ===== GAMBAR ===== */
+main img {
+    width: 100%;
+    max-width: 700px;
+    height: 370px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    display: block;
+    margin: 22px auto;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.14);
+    border: 1px solid #ddd;
+}
+
+/* ===== HEADING ===== */
+main h2 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #1a252f;
+    margin-top: 38px;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 3px solid #3498db;
+    display: inline-block;
+}
+
+main h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1a252f;
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+/* h4 di artikel — dibuat seperti teks biasa */
+main h4 {
+    font-size: 15px;
+    font-weight: 400;
+    color: #444;
+    line-height: 1.85;
+}
+
+/* ===== PROFIL — paragraf biodata ===== */
+main h3 ~ p {
+    background-color: white;
+    padding: 9px 16px;
+    border-left: 4px solid #3498db;
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 8px;
+    font-size: 14px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    text-align: left;
+}
+
+/* ===== KONTAK — daftar ul/li ===== */
+main ul {
+    list-style: none;
+    background-color: white;
+    border-radius: 10px;
+    padding: 24px 28px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.09);
+    margin-bottom: 22px;
+    border-left: 5px solid #3498db;
+}
+
+main ul li {
+    font-size: 15px;
+    color: #444;
+    padding: 11px 0;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+/* pseudo-class :last-child */
+main ul li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+/* ===== LINK INSTAGRAM — tombol bergradient ===== */
+main > a {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 11px 26px;
+    background: linear-gradient(135deg, #833ab4, #fd1d1d 50%, #fcb045);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: opacity 0.3s ease, transform 0.2s ease;
+}
+
+main > a:hover {
+    opacity: 0.88;
+    transform: translateY(-2px);
+}
+
+/* ===== FOOTER ===== */
+.main-footer {
+    background-color: #1a252f;
+    color: #7f8c8d;
+    text-align: center;
+    padding: 20px 30px;
+    font-size: 13px;
+    margin-top: auto;
+}
+
+/* ===== RESPONSIVE — layar kecil ===== */
+@media (max-width: 600px) {
+    nav {
+        padding: 0 8px;
+    }
+
+    nav a {
+        padding: 12px 11px;
+        font-size: 12.5px;
+    }
+
+    header {
+        padding: 36px 20px;
+    }
+
+    header h1 {
+        font-size: 1.35rem;
+    }
+
+    main {
+        padding: 24px 16px;
+    }
+
+    main img {
+        height: 220px;
+    }
+
+    main h2 {
+        font-size: 1.2rem;
+    }
+}
+/* ===== RESPONSIVE — layar kecil ===== */
+@media (max-width: 600px) {
+    nav {
+        padding: 0 8px;
+    }
+
+    nav a {
+        padding: 12px 11px;
+        font-size: 12.5px;
+    }
+
+    header {
+        padding: 36px 20px;
+    }
+
+    header h1 {
+        font-size: 1.35rem;
+    }
+
+    main {
+        padding: 24px 16px;
+    }
+
+    main img {
+        height: 220px;
+    }
+
+    main h2 {
+        font-size: 1.2rem;
+    }
+}
+
+/* ← TAMBAHKAN DI SINI, setelah kurung kurawal @media */
+.foto-logo {
+    height: auto;
+    object-fit: contain;
+    background-color: white;
+    padding: 10px;
+}
